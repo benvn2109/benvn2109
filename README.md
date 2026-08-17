@@ -1,0 +1,77 @@
+# Hi, I'm Vu 👋
+
+**Data Science student at Deakin University, Melbourne** — final years of a Bachelor of Data Science (2024–2027), building end-to-end analytics projects and looking for an internship or graduate role.
+
+I like problems where the answer changes what someone does on Monday: not just *what happened*, but *what to do about it*.
+
+🔗 **[Full portfolio with write-ups →](https://datascienceportfol.io/benvn2109)**
+
+---
+
+## 🛠️ What I work with
+
+| | |
+|---|---|
+| **Languages & querying** | Python (pandas, NumPy), SQL (MySQL) |
+| **Visualisation & BI** | Tableau, Excel (PivotTables, Power Query, INDEX/MATCH), Matplotlib, Seaborn |
+| **Working methods** | Data cleaning & consolidation, exploratory analysis, dashboard design, business recommendation |
+
+---
+
+## 📊 Selected projects
+
+### Digital Marketing Strategy Analysis · SQL
+
+![Digital Marketing Strategy Analysis](assets/sql-project.png)
+
+Analysed 99,093 US web sessions from the Google Merchandise Store to work out where the marketing budget should go. The dataset had no usable session key, so I built one from visitor and visit IDs and resolved the midnight-boundary duplicates that created, then used window functions and CASE aggregations to measure bounce, conversion and revenue by channel, device, day and region.
+
+**What I found:** mobile drove 24% of sessions but only 5% of the $373K revenue — a checkout problem, not an acquisition problem. Referral traffic converted at 6.6% against a 32.5% site-wide bounce rate, while affiliates bounced at 51% and converted once in 779 sessions. 79% of visitors never returned.
+
+`SQL` · `Window functions` · `CTEs` · `Data cleaning` · `Channel analysis`
+
+---
+
+### Optimal Stock Level Analysis · Python
+
+![Optimal Stock Level Analysis](assets/python-project.png)
+
+Consolidated six inventory datasets — opening and closing stock, purchases, sales, invoices, vendor pricing — into a single product-level table in pandas, validating the merge by reconciling on-hand totals against the source files before trusting any of it. Then built a reorder model: average daily sales and supplier lead time per product, feeding a Reorder Point, with EOQ for anything that had fallen below it.
+
+**What I found:** the framing was backwards. Only 3 of the 20 best-selling products were at risk of stockout — the other 17 were carrying stock well above what demand and lead time justified, one at nearly nine times its reorder point. The discrepancy analysis also surfaced individual products with six figures of stock unaccounted for.
+
+`Python` · `pandas` · `NumPy` · `Data consolidation` · `Inventory modelling (ROP & EOQ)`
+
+---
+
+### Executive Sales Performance Dashboard · Tableau
+
+![Executive Sales Performance Dashboard](assets/tableau-project.png)
+
+A parameter-driven KPI dashboard for a European tech retailer. Two parameters — year and metric — let one set of views serve four measures, with CASE calculations swapping the active metric and paired current/prior-year aggregations feeding KPI tiles that colour themselves on performance. A choropleth map of Europe doubles as a filter for the whole view.
+
+**What I found:** sales grew 36.2% and profit 30.9%, but the customer base grew only 6.0% against a 26.7% rise in orders. The growth came from existing customers buying more often, which points at retention rather than acquisition spend.
+
+`Tableau` · `Parameters` · `Calculated fields` · `Dual-axis charts` · `Choropleth mapping` · `Dashboard actions`
+
+---
+
+### Financial Performance Dashboard · Excel
+
+![Financial Performance Dashboard](assets/excel-project.png)
+
+A consulting firm's financial models lived in separate country-level files, so nobody could see the business as a whole. I consolidated eight years of revenue, gross profit and EBITDA across two countries, three service lines and two customer segments using INDEX/MATCH and VLOOKUP, then built the reporting layer with PivotTables, PivotCharts and slicers.
+
+**What I found:** a healthy 60% gross margin collapsing to a 16% EBITDA margin — overheads, not cost of sales, were the problem. Marketing generated the most revenue and gross profit but the thinnest EBITDA margin of the three service lines.
+
+`Excel` · `PivotTables` · `Power Query` · `INDEX/MATCH` · `Financial analysis` · `Dashboard design`
+
+---
+
+## 📫 Get in touch
+
+- **Portfolio:** [datascienceportfol.io/benvn2109](https://datascienceportfol.io/benvn2109)
+- **LinkedIn:** https://www.linkedin.com/in/benvunguyen/
+- **Email:** benvn2109@gmail.com
+
+Based in Melbourne, Australia 🇦🇺 — open to internship and graduate opportunities in data analytics, BI, data engineering and data science.
