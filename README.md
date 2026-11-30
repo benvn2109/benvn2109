@@ -12,8 +12,8 @@ I like problems where the answer changes what someone does on Monday: not just *
 
 | | |
 |---|---|
-| **Languages & querying** | Python (pandas, NumPy), SQL (MySQL, Snowflake) |
-| **Visualisation & BI** | Tableau, Streamlit, Plotly, Excel (PivotTables, Power Query, INDEX/MATCH), Matplotlib, Seaborn |
+| **Languages & querying** | Python (pandas, NumPy), SQL (MySQL, Snowflake, DuckDB) |
+| **Visualisation & BI** | Power BI (DAX), Tableau, Streamlit, Plotly, Excel (PivotTables, Power Query, INDEX/MATCH), Matplotlib, Seaborn |
 | **Working methods** | Data modelling (medallion architecture), data quality testing, data cleaning & consolidation, exploratory analysis, dashboard design, business recommendation |
 
 ---
@@ -21,6 +21,8 @@ I like problems where the answer changes what someone does on Monday: not just *
 ## 📊 Selected projects
 
 ### Airline Analytics: End-to-End Flight Data Pipeline · Snowflake, dbt, Airflow
+
+![Airline Analytics](assets/airline_project.png)
 
 Airline Analytics Pipeline
 
@@ -43,6 +45,16 @@ Analysed 99,093 US web sessions from the Google Merchandise Store to work out wh
 `SQL` · `Window functions` · `CTEs` · `Data cleaning` · `Channel analysis`
 
 ---
+
+### LCK 2024–2026 Match Analysis · Python, DuckDB, Power BI
+
+![LCK 2024–2026 Match Analysis](asssets/lck_project_banner.png)
+
+An end-to-end analysis of every game played by teams in the LCK, Korea's top League of Legends league, from 2024 to 2026: 2,107 games across domestic play, Riot international events and invitationals. I converted Oracle's Elixir match data to Parquet, cleaned it in pandas (tagging each game as domestic, Riot international or third-party, and each opponent as LCK or not), and analysed it with DuckDB SQL. The results feed a Power BI dashboard built on a star schema with DAX measures and dependent slicers. I also built a player impact score: each player's stats compared only with others in the same position, as z-scores, scaled to a score out of 10.
+
+What I found: Gen.G led the league at 72.7%, but the gap is closing: their win rate fell from 78.5% to 67.9% over three seasons while the bottom teams climbed. LCK teams won 69% of games against other regions at MSI, Worlds and First Stand. Gold lead at 15 minutes and baron control tracked team win rate almost perfectly (r ≈ 0.98), while first blood barely mattered (0.42). What really separated the top three teams was comebacks: they won 43% of games when behind at 15 minutes, against 23% for everyone else.
+
+`Python` · `pandas` · `DuckDB` · `SQL` · `Parquet` · `Power BI` · `DAX` · `Data modelling` · `Statistical analysis`
 
 ### Optimal Stock Level Analysis · Python
 
