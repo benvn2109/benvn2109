@@ -48,7 +48,7 @@ Analysed 99,093 US web sessions from the Google Merchandise Store to work out wh
 
 ### LCK 2024–2026 Match Analysis · Python, DuckDB, Power BI
 
-![LCK 2024–2026 Match Analysis](asssets/lck_project_banner.png)
+![LCK 2024–2026 Match Analysis](assets/lck_project_banner.png)
 
 An end-to-end analysis of every game played by teams in the LCK, Korea's top League of Legends league, from 2024 to 2026: 2,107 games across domestic play, Riot international events and invitationals. I converted Oracle's Elixir match data to Parquet, cleaned it in pandas (tagging each game as domestic, Riot international or third-party, and each opponent as LCK or not), and analysed it with DuckDB SQL. The results feed a Power BI dashboard built on a star schema with DAX measures and dependent slicers. I also built a player impact score: each player's stats compared only with others in the same position, as z-scores, scaled to a score out of 10.
 
