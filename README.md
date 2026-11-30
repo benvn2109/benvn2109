@@ -12,13 +12,25 @@ I like problems where the answer changes what someone does on Monday: not just *
 
 | | |
 |---|---|
-| **Languages & querying** | Python (pandas, NumPy), SQL (MySQL) |
-| **Visualisation & BI** | Tableau, Excel (PivotTables, Power Query, INDEX/MATCH), Matplotlib, Seaborn |
-| **Working methods** | Data cleaning & consolidation, exploratory analysis, dashboard design, business recommendation |
+| **Languages & querying** | Python (pandas, NumPy), SQL (MySQL, Snowflake) |
+| **Visualisation & BI** | Tableau, Streamlit, Plotly, Excel (PivotTables, Power Query, INDEX/MATCH), Matplotlib, Seaborn |
+| **Working methods** | Data modelling (medallion architecture), data quality testing, data cleaning & consolidation, exploratory analysis, dashboard design, business recommendation |
 
 ---
 
 ## 📊 Selected projects
+
+### Airline Analytics: End-to-End Flight Data Pipeline · Snowflake, dbt, Airflow
+
+Airline Analytics Pipeline
+
+An automated ELT pipeline that pulls daily flight data for six international airports (New York, London, Paris, Tokyo, Dubai, Sydney) from the OpenSky Network API. Airflow, running in Docker, loads it raw into Snowflake. dbt then models it through bronze, silver and gold layers: deduplication with window functions, surrogate keys, airport and airline dimensions from seed files, and tests on every layer. A Streamlit dashboard sits on top for an airport operations director.
+
+What I found: the hardest part was the data, not the tooling. Repeated DAG runs duplicated flights, connecting airports came through with no names, and some records showed circular or 16-hour-plus flights, each handled in the silver layer or flagged by tests. Over a 7-day backfill, Tokyo Haneda ranked first of the six with 1,309 average daily movements against a peer average of 1,043, and spent 7 hours a day above 85% of its peak capacity, which points to off-peak slot incentives rather than more gates.
+
+`Snowflake` · `dbt` · `Apache Airflow` · `Docker` · `Python` · `SQL` · `Streamlit` · `Data modelling` · `Data quality testing`
+
+---
 
 ### Digital Marketing Strategy Analysis · SQL
 
